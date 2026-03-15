@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="media/terminal-de-codigo-favcon.png" type="image/x-icon">
+    <script src="calculadora-imc-.js"></script>
+    <title>Calculadora de IMC</title>
+</head>
+
+<body>
+    <header class="cabecalho">
+        <h1 class="h1cab">Calcule o seu IMC Agora!</h1>
+    </header>
+    <article>
+        <h2 class="h2art">O que é IMC ?</h2>
+        <p class="p-art">É uma medida internacional, adotada pela OMS, que avalia se uma pessoa está no peso
+            ideal em
+            relação à sua altura, ajudando a identificar sobrepeso ou desnutrição.</p> <br>
+        <ul class="lista">
+            <strong>
+                <li class="tit-li">Classificação (Adultos):</li>
+            </strong>
+            <li>Abaixo de 18,5: Abaixo do peso.</li>
+            <li>18,5 - 24,9: Peso normal.</li>
+            <li>25,0 - 29,9: Sobrepeso.</li>
+            <li>30,0 ou mais: Obesidade.</li>
+        </ul>
+    </article>
+    <main class="caixa-principal">
+        <h1 class="titulo">Calculadora de IMC</h1>
+        <div class="info">
+            <label for="valor" class="txt-label">Peso (KG)</label><br>
+            <input type="number" id="peso">
+        </div>
+        <div class="info">
+            <label for="valor" class="txt-label">Altura (Metros)</label><br>
+            <input type="number" id="altura">
+        </div>
+        <div class="conteiner-botao">
+            <button onclick="Calcularimc()">Calcular</button>
+        </div>
+        <p id="resultado" class="result-conta"></p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ricardo Medeiros - Todos os direitos reservados</p>
+    </footer>
+</body>
+
+
+</html>

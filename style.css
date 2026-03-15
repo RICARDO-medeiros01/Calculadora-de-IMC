@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    height: 100%;
+}
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 12px;
+    color: black;
+    background-color: #025951;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /*garante que o body ocupe toda a altura*/
+}
+
+.caixa-principal {
+    /*position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 400px;
+    padding: 40px;
+    background: rgb(3, 140, 62);
+    box-sizing: border-box;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    
+    ######Forma errada!######*/
+
+    width: 400px;
+    padding: 40px;
+    background: rgb(3, 140, 62);
+    box-sizing: border-box;
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.6);
+    border-radius: 15px;
+    margin: 20px auto; /* centraliza horizontalmente */
+    /* Para centralizar verticalmente, vamos usar o flexbox no body e ajustar as margens */
+
+}
+
+.titulo {
+    text-align: center;
+    margin-top: -30px;
+    color: #0cf25d;
+}
+
+.txt-label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #034159;
+}
+
+input {
+    margin-top: 10px;
+    width: 300px;
+    height: 35px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: normal;
+    border-radius: 15px;
+
+}
+
+.info {
+    text-align: center;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 10px;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bolder;
+    background-color: #0cf25d;
+    color: #034159;
+}
+
+button:hover {
+    background-color: #025951;
+    color: #0cf25d;
+}
+
+.conteiner-botao {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 95%;
+    margin: 10px 0;
+
+}
+
+.result-conta {
+    font-size: 20px;
+    text-align: center;
+    font-weight: bolder;
+}
+
+.result-conta:hover{
+    color: #0cf25d;
+}
+
+header {
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: #0cf25d;
+}
+
+.cabecalho {
+    background: rgba(2, 115, 94, 0.5);
+    box-sizing: border-box;
+    box-shadow: 0 0.5px 30px;
+    color: black;
+
+}
+
+.h1cab {
+    color: #0cf25d;
+}
+
+article {
+    margin-top: 40px;
+    text-align: justify;
+    text-align: center;
+    font-size: 15px;
+
+}
+
+.h2art {
+    color: #038c3e;
+}
+
+.p-art {
+    color: rgba(240, 248, 255, 0.63);
+}
+
+.lista {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: rgba(240, 248, 255, 0.63)
+}
+
+.tit-li {
+    color: #0cf25d;
+}
+
+footer{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 15px;
+    color: #ffffff;
+}
